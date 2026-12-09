@@ -300,8 +300,12 @@ Dark Glass:
     }
     :host {
       --mdc-drawer-scrim-color: var(--mdc-dialog-scrim-color);
-      /* Dashboard gradient behind every panel (settings, tools, profile...).
-         Panels are transparent, so this shows through them. */
+    }
+
+  # Settings, tools and other panels draw their background on this element.
+  # Use the same gradient as the dashboards so they match.
+  card-mod-top-app-bar-fixed: |
+    :host {
       background: var(--lovelace-background);
     }
 
