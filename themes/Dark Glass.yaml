@@ -258,13 +258,11 @@ Dark Glass:
   frosted-glass-slider-track: 'var(--slider-track-color)'
 
   card-mod-badge: |
-    ha-badge,
-    .badge {
+    /* The badge reads these variables inside its shadow root, so they reach it by inheritance.
+       Same dark glass fill as the cards, otherwise the blur brightens the badge. */
+    ha-badge {
+      --ha-card-background: var(--dark-glass-fill);
       --ha-card-box-shadow: var(--frosted-glass-badge-shadow);
-    }
-    /* Same dark glass fill as the cards, otherwise the blur brightens the badge. */
-    .badge {
-      background: var(--dark-glass-fill), var(--ha-card-glass-tint);
     }
 
   card-mod-sidebar: |
