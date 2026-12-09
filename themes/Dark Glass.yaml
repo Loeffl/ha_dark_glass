@@ -249,7 +249,7 @@ Dark Glass:
   ha-card-backdrop-filter: 'blur(10px) saturate(1.25) contrast(var(--frosted-glass-contrast, 1))'
   ha-card-glass-tint: 'transparent'
   ha-card-glass-inset-shadow: 'inset 3px 3px 0.5px -3.5px rgba(255, 255, 255, 0.50), inset -2px -2px 0.5px -2px rgba(255, 255, 255, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.06)'
-  dark-glass-fill: 'linear-gradient(180deg, rgba(14, 17, 30, 0.50), rgba(5, 6, 12, 0.62))'
+  dark-glass-fill: 'linear-gradient(180deg, rgba(20, 21, 24, 0.50), rgba(9, 10, 12, 0.62))'
   frosted-glass-menu-surface: 'rgb(2, 6, 11)'
   frosted-glass-control-surface: 'rgba(2, 6, 11, 0.32)'
   frosted-glass-badge-shadow: 'var(--ha-card-glass-inset-shadow), 0 3px 10px rgba(0, 0, 0, 0.22)'
@@ -545,7 +545,7 @@ Dark Glass:
   warning-color: 'rgb(255, 219, 117)'
   error-color: 'rgb(234, 114, 135)'
   # Same background as the dashboards (also used behind the sidebar)
-  background-image: "radial-gradient(ellipse 45% 55% at 18% 20%, rgba(40,60,160,0.85), transparent 70%) fixed, radial-gradient(ellipse 45% 60% at 80% 78%, rgba(90,40,150,0.8), transparent 70%) fixed, radial-gradient(ellipse 35% 45% at 58% 15%, rgba(20,110,150,0.7), transparent 70%) fixed, radial-gradient(ellipse 40% 50% at 30% 85%, rgba(30,40,110,0.7), transparent 70%) fixed, #0a0c18 fixed"
+  background-image: "linear-gradient(135deg, #3a1f70 0%, #25286a 40%, #172255 75%, #0d1330 100%) fixed, #0d1020 fixed"
   lovelace-background: 'var(--background-image)'
   primary-background-color: 'rgb(2, 6, 11)'
   secondary-background-color: 'rgba(2, 6, 11, 0.5)'
