@@ -103,26 +103,12 @@ Dark Glass:
       content: var(--frosted-glass-card-layer-content, '');
       position: absolute;
       inset: 0;
-      background: var(--dark-glass-glow), var(--dark-glass-fill), var(--ha-card-glass-tint);
+      background: var(--dark-glass-fill), var(--ha-card-glass-tint);
       /* Paint the reflection on the filtered layer so blur cannot erase it. */
       box-shadow: var(--ha-card-glass-inset-shadow);
       backdrop-filter: var(--ha-card-backdrop-filter);
       -webkit-backdrop-filter: var(--ha-card-backdrop-filter);
       z-index: -1;
-      pointer-events: none;
-      border-radius: inherit;
-    }
-
-    /* Rim light: bright at two corners, fading out along the edges. */
-    :where(:host(:not(mushroom-template-card):not(room-summary-card))) ha-card::after {
-      content: var(--frosted-glass-card-layer-content, '');
-      position: absolute;
-      inset: 0;
-      padding: 1px;
-      background: var(--dark-glass-rim);
-      -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-      -webkit-mask-composite: xor;
-      mask-composite: exclude;
       pointer-events: none;
       border-radius: inherit;
     }
@@ -147,12 +133,7 @@ Dark Glass:
     :host(.text-only) ha-card::before,
     ha-card.text-only::before,
     :host(mushroom-title-card) ha-card::before,
-    :host(mushroom-chips-card) ha-card::before,
-    :host(hui-heading-card) ha-card::after,
-    :host(.text-only) ha-card::after,
-    ha-card.text-only::after,
-    :host(mushroom-title-card) ha-card::after,
-    :host(mushroom-chips-card) ha-card::after {
+    :host(mushroom-chips-card) ha-card::before {
       content: none !important;
     }
 
@@ -167,10 +148,7 @@ Dark Glass:
     }
     :host(bubble-card) ha-card::before,
     :host(.type-custom-bubble-card) ha-card::before,
-    ha-card:has(.bubble-container)::before,
-    :host(bubble-card) ha-card::after,
-    :host(.type-custom-bubble-card) ha-card::after,
-    ha-card:has(.bubble-container)::after {
+    ha-card:has(.bubble-container)::before {
       content: none !important;
     }
     :where(:host(bubble-card), :host(.type-custom-bubble-card)) ha-card,
@@ -212,10 +190,6 @@ Dark Glass:
     :host(.type-custom-navbar-card) {
       --card-background-color: var(--ha-card-background, transparent);
       --material-shadow-elevation-2dp: var(--ha-card-box-shadow);
-    }
-    :host(navbar-card) ha-card::after,
-    :host(.type-custom-navbar-card) ha-card::after {
-      content: none !important;
     }
     .navbar ha-card,
     :host(navbar-card) ha-card,
@@ -260,8 +234,7 @@ Dark Glass:
       -webkit-backdrop-filter: none;
       border: none;
     }
-    ha-card[style*="background: transparent"]::before,
-    ha-card[style*="background: transparent"]::after {
+    ha-card[style*="background: transparent"]::before {
       content: none !important;
     }
 
@@ -275,10 +248,8 @@ Dark Glass:
   # Global glass tokens are inherited by dialogs, sidebar and custom cards.
   ha-card-backdrop-filter: 'blur(10px) saturate(1.25) contrast(var(--frosted-glass-contrast, 1))'
   ha-card-glass-tint: 'transparent'
-  ha-card-glass-inset-shadow: 'inset 0 1px 0 rgba(255, 255, 255, 0.08)'
-  dark-glass-fill: 'linear-gradient(135deg, rgba(26, 30, 48, 0.55), rgba(8, 10, 20, 0.70))'
-  dark-glass-glow: 'linear-gradient(transparent, transparent)'
-  dark-glass-rim: 'linear-gradient(135deg, rgba(255, 255, 255, 0.45) 0%, rgba(255, 255, 255, 0.07) 28%, rgba(255, 255, 255, 0.03) 62%, rgba(255, 255, 255, 0.22) 100%)'
+  ha-card-glass-inset-shadow: 'inset 3px 3px 0.5px -3.5px rgba(255, 255, 255, 0.50), inset -2px -2px 0.5px -2px rgba(255, 255, 255, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.06)'
+  dark-glass-fill: 'linear-gradient(180deg, rgba(24, 28, 46, 0.58), rgba(8, 10, 20, 0.66))'
   frosted-glass-menu-surface: 'rgb(2, 6, 11)'
   frosted-glass-control-surface: 'rgba(2, 6, 11, 0.32)'
   frosted-glass-badge-shadow: 'var(--ha-card-glass-inset-shadow), 0 3px 10px rgba(0, 0, 0, 0.22)'
@@ -571,7 +542,7 @@ Dark Glass:
   card-background-color: 'var(--frosted-glass-menu-surface)'
   ha-card-background: 'transparent'
   ha-card-border-radius: '18px'
-  ha-card-border-color: 'rgba(234, 235, 238, 0.22)'
+  ha-card-border-color: 'rgba(234, 235, 238, 0.10)'
   ha-card-border-width: '0.5px'
   ha-card-border-style: 'solid'
   ha-card-border: 'var(--ha-card-border-width) solid var(--ha-card-border-color)'
