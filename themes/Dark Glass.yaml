@@ -261,7 +261,8 @@ Dark Glass:
     /* The badge reads these variables inside its shadow root, so they reach it by inheritance.
        Same dark glass fill as the cards, otherwise the blur brightens the badge. */
     ha-badge {
-      --ha-card-background: var(--dark-glass-fill);
+      /* Small pills read darker than the tall cards with the same fill, so use a lighter one. */
+      --ha-card-background: linear-gradient(180deg, rgba(20, 21, 24, 0.30), rgba(9, 10, 12, 0.42));
       --ha-card-box-shadow: var(--frosted-glass-badge-shadow);
     }
 
