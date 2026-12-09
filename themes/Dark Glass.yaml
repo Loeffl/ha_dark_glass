@@ -309,13 +309,22 @@ Dark Glass:
   # Use the same gradient as the dashboards so they match.
   card-mod-top-app-bar-fixed: |
     :host {
-      background: var(--lovelace-background);
+      background: var(--dark-glass-fill), var(--lovelace-background);
+      box-shadow: inset 0 -1px 0 rgba(255, 255, 255, 0.10);
     }
 
   # =========================
   # CARD-MOD-ROOT GLOBAL CSS
   # =========================
   card-mod-root: |
+    /* Top bar: same dark glass as the cards, with a light edge at the bottom. */
+    .header {
+      background: var(--dark-glass-fill) !important;
+      backdrop-filter: blur(10px) saturate(1.25) !important;
+      -webkit-backdrop-filter: blur(10px) saturate(1.25) !important;
+      box-shadow: inset 0 -1px 0 rgba(255, 255, 255, 0.10), 0 8px 24px rgba(0, 0, 0, 0.30);
+      border-bottom: none !important;
+    }
     :host {
 
       /* Glass system tokens (new, dark-tuned) */
