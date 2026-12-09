@@ -262,6 +262,10 @@ Dark Glass:
     .badge {
       --ha-card-box-shadow: var(--frosted-glass-badge-shadow);
     }
+    /* Same dark glass fill as the cards, otherwise the blur brightens the badge. */
+    .badge {
+      background: var(--dark-glass-fill), var(--ha-card-glass-tint);
+    }
 
   card-mod-sidebar: |
     :host {
