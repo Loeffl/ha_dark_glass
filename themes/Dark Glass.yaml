@@ -277,7 +277,7 @@ Dark Glass:
       inset: 0;
       z-index: -1;
       pointer-events: none;
-      background: var(--sidebar-background-color);
+      background: var(--dark-glass-fill);
       backdrop-filter: var(--sidebar-backdrop-filter, none);
       -webkit-backdrop-filter: var(--sidebar-backdrop-filter, none);
       box-shadow: inset -1px 0 0 var(--sidebar-border-color);
@@ -536,7 +536,7 @@ Dark Glass:
   warning-color: 'rgb(255, 219, 117)'
   error-color: 'rgb(234, 114, 135)'
   # Same background as the dashboards (also used behind the sidebar)
-  background-image: "radial-gradient(ellipse 45% 55% at 18% 20%, rgba(40,60,160,0.85), transparent 70%), radial-gradient(ellipse 45% 60% at 80% 78%, rgba(90,40,150,0.8), transparent 70%), radial-gradient(ellipse 35% 45% at 58% 15%, rgba(20,110,150,0.7), transparent 70%), radial-gradient(ellipse 40% 50% at 30% 85%, rgba(30,40,110,0.7), transparent 70%), #0a0c18"
+  background-image: "radial-gradient(ellipse 45% 55% at 18% 20%, rgba(40,60,160,0.85), transparent 70%) fixed, radial-gradient(ellipse 45% 60% at 80% 78%, rgba(90,40,150,0.8), transparent 70%) fixed, radial-gradient(ellipse 35% 45% at 58% 15%, rgba(20,110,150,0.7), transparent 70%) fixed, radial-gradient(ellipse 40% 50% at 30% 85%, rgba(30,40,110,0.7), transparent 70%) fixed, #0a0c18 fixed"
   lovelace-background: 'var(--background-image)'
   primary-background-color: 'rgb(2, 6, 11)'
   secondary-background-color: 'rgba(2, 6, 11, 0.5)'
