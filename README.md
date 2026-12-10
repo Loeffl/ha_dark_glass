@@ -25,7 +25,11 @@ Make sure your `configuration.yaml` loads themes:
 ```yaml
 frontend:
   themes: !include_dir_merge_named themes
+  extra_module_url:
+    - /local/community/lovelace-card-mod/card-mod.js
 ```
+
+The `extra_module_url` entry makes card-mod load at startup. Without it, card-mod is only loaded after the first render, so the glass effect on the sidebar, header and badges can appear late or be missing on settings pages. If you use it, you can remove card-mod from your dashboard resources.
 
 ## License and credits
 
