@@ -1,4 +1,4 @@
-# Dark Glass (work in progress, glass look v2)
+# Dark Glass
 # Fork of "Frosted Glass Dark" v1.4.0 by Wessam Lauf (MIT)
 # https://github.com/wessamlauf/homeassistant-frosted-glass-themes
 
@@ -278,7 +278,8 @@ Dark Glass:
       inset: 0;
       z-index: -1;
       pointer-events: none;
-      background: var(--dark-glass-fill);
+      /* Wallpaper under the glass, so the sidebar looks the same on every page. */
+      background: var(--dark-glass-fill), var(--lovelace-background);
       backdrop-filter: var(--sidebar-backdrop-filter, none);
       -webkit-backdrop-filter: var(--sidebar-backdrop-filter, none);
       box-shadow: inset -1px 0 0 var(--sidebar-border-color);
