@@ -549,7 +549,7 @@ Dark Glass:
   # Same background as the dashboards (also used behind the sidebar)
   background-image: "linear-gradient(135deg, #3a1f70 0%, #25286a 40%, #172255 75%, #0d1330 100%) fixed, #0d1020 fixed"
   lovelace-background: 'var(--background-image)'
-  primary-background-color: 'rgb(2, 6, 11)'
+  primary-background-color: '#1b1d21'
   secondary-background-color: 'rgba(2, 6, 11, 0.5)'
   clear-background-color: 'rgba(2, 6, 11, 0.7)'
   card-background-color: 'var(--frosted-glass-menu-surface)'
